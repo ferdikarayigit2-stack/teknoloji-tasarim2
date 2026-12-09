@@ -1,0 +1,6 @@
+{
+  "name": "TeknoTasarım Atölyesi",
+  "description": "Teknoloji ve Tasarım dersi konu anlatımları, interaktif etkinlikler, eğitici oyunlar ve QR kod paylaşım platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
